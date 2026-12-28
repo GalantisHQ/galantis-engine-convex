@@ -1,0 +1,11 @@
+Galantis Engine for Convex
+Copyright (c) 2026 DigiFist BV, under the MIT license in LICENSE.
+
+These files come from the component template of Convex, some of them changed:
+https://github.com/get-convex/templates/tree/main/template-component
+They are under the Apache License, version 2.0, in LICENSE-APACHE:
+
+- src/test.ts
+- example/src/main.tsx, example/src/index.css, example/index.html, example/vite.config.ts
+- example/tsconfig.json, example/convex/tsconfig.json
+- package.json, convex.json, tsconfig*.json, vitest.config.js, .prettierrc.json, .gitignore
