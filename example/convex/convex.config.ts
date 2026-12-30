@@ -1,6 +1,6 @@
 import { defineApp } from "convex/server";
 import { v } from "convex/values";
-import galantis from "@galantis/convex/convex.config.js";
+import galantis from "@galantis/engine-convex/convex.config.js";
 
 const app = defineApp({
   env: {

@@ -19,7 +19,7 @@ const DAY = 24 * HOUR;
 
 const API = "https://api.engine.galantis.com/api/v1";
 /** What this component calls itself on each call. A test holds the version to that of package.json. */
-const CLIENT = "convex/1.0.0";
+const CLIENT = "convex/1.0.1";
 
 /**
  * The API keeps an `Idempotency-Key` for 24 hours. The last attempt is well within them, so no

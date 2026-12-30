@@ -1,7 +1,7 @@
 {
-  "name": "@galantis/convex",
+  "name": "@galantis/engine-convex",
   "description": "Send email and WhatsApp from Convex with Galantis Engine: queued with your data, sent once, with a live status.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "keywords": [
     "convex",
     "component",

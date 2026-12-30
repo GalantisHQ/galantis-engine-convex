@@ -1,5 +1,5 @@
 /// <reference types="vite/client" />
-import component from "@galantis/convex/test";
+import component from "@galantis/engine-convex/test";
 import { convexTest } from "convex-test";
 import { describe, expect, expectTypeOf, test, vi } from "vitest";
 import {

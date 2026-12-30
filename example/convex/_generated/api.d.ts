@@ -53,5 +53,5 @@ export declare const internal: FilterApi<
 >;
 
 export declare const components: {
-  galantis: import("@galantis/convex/_generated/component.js").ComponentApi<"galantis">;
+  galantis: import("@galantis/engine-convex/_generated/component.js").ComponentApi<"galantis">;
 };

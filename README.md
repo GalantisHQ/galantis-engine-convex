@@ -2,7 +2,7 @@
 
 # Galantis Engine for Convex
 
-[![npm version](https://img.shields.io/npm/v/@galantis/convex?label=npm&color=143cff)](https://www.npmjs.com/package/@galantis/convex) [![License: MIT](https://img.shields.io/badge/license-MIT-143cff)](LICENSE)
+[![npm version](https://img.shields.io/npm/v/@galantis/engine-convex?label=npm&color=143cff)](https://www.npmjs.com/package/@galantis/engine-convex) [![License: MIT](https://img.shields.io/badge/license-MIT-143cff)](LICENSE)
 
 [Guide for Convex](https://www.galantis.com/engine/convex) · [Documentation](https://www.galantis.com/engine/docs) · [Get an API key](https://console.engine.galantis.com/sign-up)
 
@@ -23,14 +23,14 @@ WhatsApp templates go the same road.
 ## Installation
 
 ```sh
-npm install @galantis/convex
+npm install @galantis/engine-convex
 ```
 
 ```ts
 // convex/convex.config.ts
 import { defineApp } from "convex/server";
 import { v } from "convex/values";
-import galantis from "@galantis/convex/convex.config.js";
+import galantis from "@galantis/engine-convex/convex.config.js";
 
 const app = defineApp({
   env: {
@@ -60,7 +60,7 @@ npx convex env set GALANTIS_API_KEY <your key>
 
 ```ts
 // convex/galantis.ts
-import { Galantis } from "@galantis/convex";
+import { Galantis } from "@galantis/engine-convex";
 import { components } from "./_generated/api";
 
 export const galantis = new Galantis(components.galantis, {
@@ -207,7 +207,7 @@ await galantis.sendWhatsAppTemplate(ctx, {
 ## Test your app
 
 ```ts
-import component from "@galantis/convex/test";
+import component from "@galantis/engine-convex/test";
 
 const t = convexTest(schema, modules);
 component.register(t);

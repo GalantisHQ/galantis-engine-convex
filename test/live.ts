@@ -5,10 +5,10 @@
 // calls of `fetch` are real, and go to the test environment in the place of our own address.
 // It stops before the first email when the key is not a sandbox key, refuses the address of
 // production, writes only to the sandbox's own recipients and never prints the key.
-import component from "@galantis/convex/test";
+import component from "@galantis/engine-convex/test";
 import { convexTest } from "convex-test";
 import { expect, test, vi } from "vitest";
-import type { Email, Message } from "@galantis/convex";
+import type { Email, Message } from "@galantis/engine-convex";
 import { galantis } from "../example/convex/galantis";
 import schema from "../example/convex/schema";
 
