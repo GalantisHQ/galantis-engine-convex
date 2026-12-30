@@ -1,4 +1,10 @@
+[![Galantis Engine for Convex](https://raw.githubusercontent.com/GalantisHQ/galantis-engine-convex/main/.github/cover.png)](https://www.galantis.com/engine/convex)
+
 # Galantis Engine for Convex
+
+[![npm version](https://img.shields.io/npm/v/@galantis/convex?label=npm&color=143cff)](https://www.npmjs.com/package/@galantis/convex) [![License: MIT](https://img.shields.io/badge/license-MIT-143cff)](LICENSE)
+
+[Guide for Convex](https://www.galantis.com/engine/convex) · [Documentation](https://www.galantis.com/engine/docs) · [Get an API key](https://console.engine.galantis.com/sign-up)
 
 <!-- START: Include on https://convex.dev/components -->
 
@@ -221,5 +227,13 @@ Questions: [support@galantis.com](mailto:support@galantis.com)
 the status live. `npm install`, `npm run dev`, set the two variables, then
 `npm run dev:frontend`.
 
-MIT, see [LICENSE](./LICENSE). Some build files and the frame of the example
-come from the component template of Convex, see [NOTICE](./NOTICE).
+## Documentation and help
+
+- [Galantis Engine for Convex](https://www.galantis.com/engine/convex): how it works, with examples
+- [Documentation](https://www.galantis.com/engine/docs) and [every error with its fix](https://www.galantis.com/engine/messaging/errors)
+- For AI assistants and coding agents: [llms.txt](https://www.galantis.com/engine/llms.txt). Every page of the documentation is also there as Markdown: add `.md` to its address
+- Questions: support@galantis.com, or [an issue on GitHub](https://github.com/GalantisHQ/galantis-engine-convex/issues)
+
+## License
+
+[MIT](LICENSE). Galantis is a trade name of DigiFist BV, Antwerp, Belgium. Convex is a trademark of its owner. This component is made by Galantis, not by Convex. Some build files and the frame of the example come from the component template of Convex, see [NOTICE](./NOTICE).

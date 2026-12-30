@@ -9,15 +9,17 @@
     "transactional email",
     "whatsapp",
     "webhooks",
-    "galantis"
+    "galantis",
+    "email-api",
+    "galantis-engine"
   ],
   "homepage": "https://www.galantis.com/engine/convex",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/GalantisHQ/convex-galantis.git"
+    "url": "git+https://github.com/GalantisHQ/galantis-engine-convex.git"
   },
   "bugs": {
-    "url": "https://github.com/GalantisHQ/convex-galantis/issues",
+    "url": "https://github.com/GalantisHQ/galantis-engine-convex/issues",
     "email": "support@galantis.com"
   },
   "license": "MIT",
